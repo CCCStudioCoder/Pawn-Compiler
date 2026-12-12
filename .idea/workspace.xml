@@ -8,10 +8,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="03ab9a4b-c3b2-4d90-9d82-fabb66ddf4ad" name="Changes" comment="Publish workflow">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/common/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/common/package.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/compiler/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/compiler/package.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/package-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.github/workflows/publish.yml" beforeDir="false" afterPath="$PROJECT_DIR$/.github/workflows/publish.yml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -52,61 +49,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.000000004460976" />
-      <entry key="MS500" value="1.0246229721376092" />
-      <entry key="S2" value="1.89627646323597" />
-      <entry key="S5" value="3.153038651149526" />
-      <entry key="S10" value="3.964850578617932" />
-      <entry key="S30" value="6.497990230248697" />
-      <entry key="S60" value="9.762457348113102" />
-      <entry key="M2" value="13.10373602455384" />
-      <entry key="M5" value="19.553708463790322" />
-      <entry key="M10" value="30.197161341927444" />
-      <entry key="M15" value="39.494614643502906" />
-      <entry key="M30" value="64.86864339745266" />
-      <entry key="H1" value="101.48916020764428" />
-      <entry key="H2" value="136.4966555865595" />
-      <entry key="H4" value="161.32219145405688" />
-      <entry key="D1" value="187.16444278918908" />
-      <entry key="W1" value="192.15154750953008" />
+      <entry key="MS100" value="1.0000000000073774" />
+      <entry key="MS500" value="1.0060161948525501" />
+      <entry key="S2" value="1.3718584632000708" />
+      <entry key="S5" value="1.9877322981839067" />
+      <entry key="S10" value="2.3974496477180094" />
+      <entry key="S30" value="2.772437224822712" />
+      <entry key="S60" value="2.8824788694870027" />
+      <entry key="M2" value="2.9403368609729688" />
+      <entry key="M5" value="3.1240659484614683" />
+      <entry key="M10" value="5.616753740071579" />
+      <entry key="M15" value="10.749720714036295" />
+      <entry key="M30" value="31.745776694882757" />
+      <entry key="H1" value="70.56267167314542" />
+      <entry key="H2" value="114.3699807777305" />
+      <entry key="H4" value="148.7194907568434" />
+      <entry key="D1" value="187.01814702006797" />
+      <entry key="W1" value="194.68674129815096" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
-      <entry key="S2" value="9.455106925790807E-103" />
-      <entry key="S5" value="1.5497676024485336E-41" />
-      <entry key="S10" value="3.9367087807565005E-21" />
-      <entry key="S30" value="1.578984122481852E-7" />
-      <entry key="S60" value="3.973643318771642E-4" />
-      <entry key="M2" value="0.019933999395290464" />
-      <entry key="M5" value="0.20887920862431686" />
-      <entry key="M10" value="0.470256678479755" />
-      <entry key="M15" value="0.699170789191588" />
-      <entry key="M30" value="1.625736120782367" />
-      <entry key="H1" value="3.3207987819854554" />
-      <entry key="H2" value="5.070598487246303" />
-      <entry key="H4" value="6.34659999626211" />
-      <entry key="D1" value="7.693757506685363" />
-      <entry key="W1" value="7.955433609755219" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="9.255096520910058E-169" />
+      <entry key="S10" value="9.620341221032683E-85" />
+      <entry key="S30" value="9.871810849387035E-29" />
+      <entry key="S60" value="9.935698691781587E-15" />
+      <entry key="M2" value="9.967797496006104E-8" />
+      <entry key="M5" value="0.0015830590674591586" />
+      <entry key="M10" value="0.04093887698511773" />
+      <entry key="M15" value="0.13733584719932262" />
+      <entry key="M30" value="0.7205271877445129" />
+      <entry key="H1" value="2.21076571039945" />
+      <entry key="H2" value="4.137226539633284" />
+      <entry key="H4" value="5.73279176335487" />
+      <entry key="D1" value="7.564426382091694" />
+      <entry key="W1" value="7.936190261675444" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.019640838197241408" />
-      <entry key="MS500" value="0.4794974135786344" />
-      <entry key="S2" value="1.6845845045163286" />
-      <entry key="S5" value="3.036241903154214" />
-      <entry key="S10" value="3.8959401559870477" />
-      <entry key="S30" value="6.469386433433948" />
-      <entry key="S60" value="9.746072710650738" />
-      <entry key="M2" value="13.113672431549835" />
-      <entry key="M5" value="19.755162419342483" />
-      <entry key="M10" value="30.660964854660683" />
-      <entry key="M15" value="40.18804750064456" />
-      <entry key="M30" value="66.4893620261104" />
-      <entry key="H1" value="104.80574871548838" />
-      <entry key="H2" value="141.56430816027424" />
-      <entry key="H4" value="167.6670169055654" />
-      <entry key="D1" value="194.85785192877913" />
-      <entry key="W1" value="200.10692989870887" />
+      <entry key="MS100" value="0.9460576467325272" />
+      <entry key="MS500" value="0.9948516974507584" />
+      <entry key="S2" value="1.3383423490315103" />
+      <entry key="S5" value="1.9308835448488677" />
+      <entry key="S10" value="2.3506359177690457" />
+      <entry key="S30" value="2.7506219534438356" />
+      <entry key="S60" value="2.8706154233923398" />
+      <entry key="M2" value="2.9341505571978894" />
+      <entry key="M5" value="3.1230549685638156" />
+      <entry key="M10" value="5.655851227561851" />
+      <entry key="M15" value="10.885074016111526" />
+      <entry key="M30" value="32.46365119531557" />
+      <entry key="H1" value="72.77041969778864" />
+      <entry key="H2" value="118.5046962150285" />
+      <entry key="H4" value="154.45062585145058" />
+      <entry key="D1" value="194.5822219304226" />
+      <entry key="W1" value="202.62287918299018" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -133,26 +130,26 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
-    &quot;copilot.chat.legacySessionMetadata.migrated&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
-    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;D:/pawn-compiler&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;npm.build.executor&quot;: &quot;Debug&quot;,
-    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
-    &quot;ts.external.directory.path&quot;: &quot;D:\\pawn-compiler\\node_modules\\@typescript\\typescript-win32-x64\\lib&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "copilot.chat.legacySessionMetadata.migrated": "true",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "junie.onboarding.icon.badge.shown": "true",
+    "last_opened_file_path": "D:/pawn-compiler",
+    "nodejs_package_manager_path": "npm",
+    "npm.build.executor": "Debug",
+    "to.speed.mode.migration.done": "true",
+    "ts.external.directory.path": "D:\\pawn-compiler\\common\\node_modules\\typescript\\lib"
   }
-}</component>
+}]]></component>
   <component name="RunManager">
     <configuration name="build" type="js.build_tools.npm" temporary="true" nameIsGenerated="true">
       <package-json value="$PROJECT_DIR$/package.json" />
@@ -187,7 +184,7 @@
       <workItem from="1797008324099" duration="1252000" />
       <workItem from="1797064532366" duration="37000" />
       <workItem from="1797064619530" duration="105000" />
-      <workItem from="1797064924145" duration="5403000" />
+      <workItem from="1797064924145" duration="5792000" />
     </task>
     <task id="LOCAL-00001" summary="Initial commit">
       <option name="closed" value="true" />
@@ -277,7 +274,15 @@
       <option name="project" value="LOCAL" />
       <updated>1797072171664</updated>
     </task>
-    <option name="localTasksCounter" value="12" />
+    <task id="LOCAL-00012" summary="Publish workflow">
+      <option name="closed" value="true" />
+      <created>1797073266258</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1797073266258</updated>
+    </task>
+    <option name="localTasksCounter" value="13" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">

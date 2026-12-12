@@ -1,0 +1,10 @@
+{
+  "name": "@pawn-compiler/compiler",
+  "private": true,
+  "dependencies": {
+    "@pawn-compiler/common": "workspace:*"
+  },
+  "scripts": {
+    "build": "tsc"
+  }
+}

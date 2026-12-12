@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="BackgroundAgentGlobalSettings">
+    <option name="selectedModelId" value="auto" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="03ab9a4b-c3b2-4d90-9d82-fabb66ddf4ad" name="Changes" comment="Publish workflow">
+      <change afterPath="$PROJECT_DIR$/common/src/index.ts" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CopilotPersistence">
+    <persistenceIdMap>
+      <entry key="_D:/pawn-compiler" value="3NKwcoZxNf4tCSfsfF5gyReIjkd" />
+    </persistenceIdMap>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="GitHub Workflow" />
+        <option value="TypeScript File" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;CCCStudioCoder&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/CCCStudioCoder/Pawn-Compiler.git&quot;,
+    &quot;accountId&quot;: &quot;cc48f22d-b3b6-46ef-80f7-275f2b0f2d61&quot;
+  }
+}</component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.5149536053090418" />
+      <entry key="MS500" value="3.8272039764605212" />
+      <entry key="S2" value="7.355342525206195" />
+      <entry key="S5" value="8.884937287273754" />
+      <entry key="S10" value="10.427245108850125" />
+      <entry key="S30" value="15.486688135559577" />
+      <entry key="S60" value="19.635248876919192" />
+      <entry key="M2" value="23.77964457716757" />
+      <entry key="M5" value="28.361637735235647" />
+      <entry key="M10" value="31.889790507601575" />
+      <entry key="M15" value="37.07535242393223" />
+      <entry key="M30" value="58.266510164026585" />
+      <entry key="H1" value="89.23759369643584" />
+      <entry key="H2" value="116.53004000745348" />
+      <entry key="H4" value="134.7730664169766" />
+      <entry key="D1" value="152.98357138036502" />
+      <entry key="W1" value="156.4180778056534" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="1.592879428139787E-222" />
+      <entry key="S10" value="1.2621430065973507E-111" />
+      <entry key="S30" value="1.11884789484257E-37" />
+      <entry key="S60" value="4.0985695885884707E-19" />
+      <entry key="M2" value="1.076115398594309E-9" />
+      <entry key="M5" value="6.798588203987178E-4" />
+      <entry key="M10" value="0.06575276126997465" />
+      <entry key="M15" value="0.30793798537893347" />
+      <entry key="M30" value="1.459026403552374" />
+      <entry key="H1" value="3.190649712997015" />
+      <entry key="H2" value="4.724008596552224" />
+      <entry key="H4" value="5.749890613074707" />
+      <entry key="D1" value="6.7741070179580865" />
+      <entry key="W1" value="6.967271683383075" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.4702347309896093" />
+      <entry key="MS500" value="3.8038733754669942" />
+      <entry key="S2" value="7.344286168538625" />
+      <entry key="S5" value="8.879602784410027" />
+      <entry key="S10" value="10.424021806954267" />
+      <entry key="S30" value="15.48444237303512" />
+      <entry key="S60" value="19.63299643334009" />
+      <entry key="M2" value="23.777774826214657" />
+      <entry key="M5" value="28.361235807720476" />
+      <entry key="M10" value="31.954552280090844" />
+      <entry key="M15" value="37.381697870620656" />
+      <entry key="M30" value="59.72259423395421" />
+      <entry key="H1" value="92.4251815663755" />
+      <entry key="H2" value="121.25181863488265" />
+      <entry key="H4" value="140.5216091048416" />
+      <entry key="D1" value="159.75741507902322" />
+      <entry key="W1" value="163.3853108316088" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3NKuwyouDaN2NLVRurN8smnOyGj" />
+  <component name="ProjectSessionTemplates">
+    <option name="panelTemplate">
+      <template>
+        <option name="modeId" value="Agent" />
+        <option name="model">
+          <model>
+            <option name="modelType" value="builtin_id" />
+            <option name="modelValue" value="auto" />
+          </model>
+        </option>
+        <option name="targetType" value="BACKGROUND" />
+        <option name="worktreeMode" value="WORKSPACE" />
+      </template>
+    </option>
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "copilot.chat.legacySessionMetadata.migrated": "true",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "junie.onboarding.icon.badge.shown": "true",
+    "last_opened_file_path": "D:/pawn-compiler",
+    "nodejs_package_manager_path": "npm",
+    "npm.build.executor": "Run",
+    "to.speed.mode.migration.done": "true",
+    "ts.external.directory.path": "D:\\pawn-compiler\\node_modules\\@typescript\\typescript-win32-x64\\lib"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="build" type="js.build_tools.npm" temporary="true" nameIsGenerated="true">
+      <package-json value="$PROJECT_DIR$/package.json" />
+      <command value="run" />
+      <scripts>
+        <script value="build" />
+      </scripts>
+      <node-interpreter value="project" />
+      <envs />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="npm.build" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-WS-262.10315.144" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="03ab9a4b-c3b2-4d90-9d82-fabb66ddf4ad" name="Changes" comment="" />
+      <created>1797008323086</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1797008323086</updated>
+      <workItem from="1797008324099" duration="1252000" />
+      <workItem from="1797064532366" duration="37000" />
+      <workItem from="1797064619530" duration="105000" />
+      <workItem from="1797064924145" duration="2615000" />
+    </task>
+    <task id="LOCAL-00001" summary="Initial commit">
+      <option name="closed" value="true" />
+      <created>1797008542451</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1797008542451</updated>
+    </task>
+    <task id="LOCAL-00002" summary="Initial commit">
+      <option name="closed" value="true" />
+      <created>1797065692314</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1797065692314</updated>
+    </task>
+    <task id="LOCAL-00003" summary="Publish workflow">
+      <option name="closed" value="true" />
+      <created>1797069780400</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1797069780400</updated>
+    </task>
+    <task id="LOCAL-00004" summary="Publish workflow">
+      <option name="closed" value="true" />
+      <created>1797070284669</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1797070284669</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Initial commit" />
+    <MESSAGE value="Publish workflow" />
+    <option name="LAST_COMMIT_MESSAGE" value="Publish workflow" />
+  </component>
+</project>

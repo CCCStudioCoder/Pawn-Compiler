@@ -1,4 +1,4 @@
-name: Publish to npm
+name: Publish Common
 
 on:
   push:
@@ -12,22 +12,21 @@ permissions:
 jobs:
   publish:
     runs-on: ubuntu-latest
-
     steps:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Setup Node
+      - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 24
+          node-version: 22
           registry-url: https://registry.npmjs.org
 
       - name: Install dependencies
-        run: pnpm ci
+        run: npm ci
 
-      - name: Build packages
-        run: pnpm run build
+      - name: Build Common
+        run: npm run build:common
 
       - name: Publish Common
-        run: npm publish --workspace=@cccsstudioinc/common --access public
+        run: npm publish --workspace=@cccstudioinc/common --access public

@@ -2,25 +2,15 @@
   "name": "@cccstudioinc/pawn-compiler",
   "version": "1.0.0",
   "private": true,
+  "type": "module",
+  "description": "The compiler and language server of The Pawn mods ecosystem",
   "workspaces": [
     "common",
     "compiler"
   ],
-  "description": "The compiler and language server of The Pawn mods ecosystem",
   "scripts": {
-    "build": "pnpm --filter @cccstudiocoder/common build",
-    "test": "pnpm -r --if-present test"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "devEngines": {
-    "packageManager": {
-      "name": "pnpm",
-      "version": "12.29.0",
-      "onFail": "download"
-    }
-  },
-  "packageManager": "pnpm@12.29.0",
-  "type": "module"
+    "build": "npm run build --workspace=@cccstudioinc/common && npm run build --workspace=@cccstudioinc/compiler",
+    "build:common": "npm run build --workspace=@cccstudioinc/common",
+    "build:compiler": "npm run build --workspace=@cccstudioinc/common && npm run build --workspace=@cccstudioinc/compiler"
+  }
 }

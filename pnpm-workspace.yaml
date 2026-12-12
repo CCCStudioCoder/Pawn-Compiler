@@ -1,4 +1,5 @@
 packages:
   - common
   - compiler
-  - extension
+allowBuilds:
+  esbuild: false

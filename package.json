@@ -1,10 +1,14 @@
 {
-  "name": "pawn-compiler",
+  "name": "@cccstudioinc/pawn-compiler",
   "version": "1.0.0",
   "private": true,
+  "workspaces": [
+    "common",
+    "compiler"
+  ],
   "description": "The compiler and language server of The Pawn mods ecosystem",
   "scripts": {
-    "build": "pnpm -r --if-present build",
+    "build": "pnpm --filter @cccstudiocoder/common build",
     "test": "pnpm -r --if-present test"
   },
   "keywords": [],

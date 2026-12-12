@@ -9,7 +9,6 @@
     "compiler"
   ],
   "scripts": {
-    "build": "npm run build --workspace=@cccstudioinc/common && npm run build --workspace=@cccstudioinc/compiler",
     "build:common": "npm run build --workspace=@cccstudioinc/common",
     "build:compiler": "npm run build --workspace=@cccstudioinc/common && npm run build --workspace=@cccstudioinc/compiler"
   }

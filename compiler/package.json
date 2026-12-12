@@ -1,15 +1,12 @@
 {
   "name": "@cccstudioinc/compiler",
+  "version": "1.0.0",
   "private": true,
+  "type": "module",
   "dependencies": {
-    "@cccstudiocoder/common": "workspace:*"
+    "@cccstudioinc/common": "^1.0.0"
   },
   "scripts": {
-    "build": "tsc"
-  },
-  "devEngines": {
-    "packageManager": {
-      "name": "bun"
-    }
+    "build": "bun build ./src/index.js --compile --outfile ./dist/pawn-compiler"
   }
 }

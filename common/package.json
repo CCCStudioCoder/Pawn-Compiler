@@ -19,7 +19,7 @@
     "access": "public"
   },
   "scripts": {
-    "build": "tsup"
+    "build": "npm run build"
   },
   "devDependencies": {
     "@typescript/typescript6": "^6.0.2",

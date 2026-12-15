@@ -26,9 +26,9 @@ jobs:
         run: npm ci
 
       - name: Build Common
-        run: npm run build:common
+        run: npm run build
 
       - name: Publish Common
-        run: npm publish --workspace=@cccstudioinc/common --access public
+        run: npm publish --access public
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NODE_AUTH_TOKEN }}

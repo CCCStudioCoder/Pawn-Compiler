@@ -1,9 +1,9 @@
 {
   "name": "@cccstudioinc/pawn-compiler",
   "version": "1.0.0",
-  "private": true,
+  "private": false,
   "type": "module",
-  "description": "The compiler and language server of The Pawn mods ecosystem",
+  "description": "The compiler and of The Pawn mods ecosystem",
   "scripts": {
     "build": "tsup"
   },
